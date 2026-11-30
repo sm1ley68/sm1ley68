@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/neural-header.jpg" />
-  <img width="100%" src="assets/neural-header.webp" alt="Yarik, Data Scientist and Machine Learning Engineer. Turning data into decisions. Building models that ship." />
+  <img width="100%" src="assets/neural-header-lossless.webp" alt="Yarik, Data Scientist and Machine Learning Engineer. Turning data into decisions. Building models that ship." />
 </picture>
 
 <div align="center">
