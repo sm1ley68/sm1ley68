@@ -1,6 +1,6 @@
 <!-- ─────────────────────────────  BANNER  ───────────────────────────── -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=210&section=header&text=Yarik&fontColor=c9d1d9&fontSize=72&fontAlignY=36&desc=Data%20Scientist%20%C2%B7%20Machine%20Learning%20Engineer&descSize=18&descAlignY=58&descColor=8b949e&animation=fadeIn" alt="header"/>
+<img width="100%" src="assets/github-profile-banner.jpg" alt="Yarik · Data Scientist · Machine Learning Engineer" />
 
 <div align="center">
 
