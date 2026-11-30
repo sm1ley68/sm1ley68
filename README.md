@@ -1,20 +1,11 @@
 <!-- ─────────────────────────────  BANNER  ───────────────────────────── -->
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero.jpg" />
-  <img width="100%" src="assets/profile-hero.webp" alt="Yarik, Data Scientist and Machine Learning Engineer. Turning data into decisions. Building models that ship." />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/optical-header.jpg" />
+  <img width="100%" src="assets/optical-header.webp" alt="Yarik, Data Scientist and Machine Learning Engineer. Turning data into decisions. Building models that ship." />
 </picture>
 
-<div align="center">
-
-<p>
-  <a href="https://t.me/sm1ley68"><img src="https://img.shields.io/badge/Telegram-0d1117?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
-  <img src="https://img.shields.io/badge/📍_Moscow-0d1117?style=flat-square&labelColor=0d1117" alt="Moscow">
-</p>
-
-</div>
-
-<br>
+[Telegram](https://t.me/sm1ley68) · Moscow
 
 <!-- ─────────────────────────────  ABOUT  ───────────────────────────── -->
 
@@ -28,24 +19,22 @@ Always open to feedback and new connections — if you've got something to share
 
 <br>
 
-<!-- ─────────────────────────────  STACK  ───────────────────────────── -->
-
-## 🛠 Tech stack
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikit-learn&logoColor=F7931E" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/LightGBM-0d1117?style=for-the-badge&logo=chartdotjs&logoColor=9EE362" alt="LightGBM">
-  <img src="https://img.shields.io/badge/Optuna-0d1117?style=for-the-badge&logo=databricks&logoColor=2F5FDE" alt="Optuna">
-  <img src="https://img.shields.io/badge/pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit">
-</p>
-
-<br>
-
 <!-- ─────────────────────────────  PROJECTS  ───────────────────────────── -->
 
 ## 📌 Featured projects
+
+### [Softline Store Advisor](https://github.com/sm1ley68/aiforge_support)
+
+<a href="https://github.com/sm1ley68/aiforge_support">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/advisor-flow.png" />
+    <img width="100%" src="assets/advisor-flow.webp" alt="Illustration of a customer question going through a product catalog to a grounded answer." />
+  </picture>
+</a>
+
+Team project. A B2B shopping assistant that helps buyers choose software, check product details, and get a quote in one chat.
+
+`Python` `FastAPI` `React` `PostgreSQL`
 
 <table>
 <tr>
@@ -88,6 +77,21 @@ End-to-end pipeline: EDA, feature engineering, model comparison and evaluation.
 </td>
 </tr>
 </table>
+
+<br>
+
+<!-- ─────────────────────────────  STACK  ───────────────────────────── -->
+
+## 🛠 Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikit-learn&logoColor=F7931E" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/LightGBM-0d1117?style=for-the-badge&logo=chartdotjs&logoColor=9EE362" alt="LightGBM">
+  <img src="https://img.shields.io/badge/Optuna-0d1117?style=for-the-badge&logo=databricks&logoColor=2F5FDE" alt="Optuna">
+  <img src="https://img.shields.io/badge/pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" alt="Streamlit">
+</p>
 
 <br>
 
