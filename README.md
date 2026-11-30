@@ -1,15 +1,11 @@
 <!-- ─────────────────────────────  BANNER  ───────────────────────────── -->
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-profile-banner.jpg" />
-  <img width="100%" src="assets/github-profile-banner.webp" alt="Yarik · Data Scientist · Machine Learning Engineer" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero.jpg" />
+  <img width="100%" src="assets/profile-hero.webp" alt="Yarik, Data Scientist and Machine Learning Engineer. Turning data into decisions. Building models that ship." />
 </picture>
 
 <div align="center">
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3400&pause=1000&color=8B949E&center=true&vCenter=true&width=480&lines=Turning+data+into+decisions;Building+models+that+ship" alt="Typing SVG" />
-</a>
 
 <p>
   <a href="https://t.me/sm1ley68"><img src="https://img.shields.io/badge/Telegram-0d1117?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
@@ -57,6 +53,13 @@ Always open to feedback and new connections — if you've got something to share
 
 ### 🕵️ [Credit Card Fraud Detection](https://github.com/sm1ley68/credit-card-fraud-detection)
 
+<a href="https://github.com/sm1ley68/credit-card-fraud-detection">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/fraud-scan.png" />
+    <img width="100%" src="assets/fraud-scan.webp" alt="Illustration of a scanner highlighting one anomalous transaction." />
+  </picture>
+</a>
+
 Detecting fraudulent transactions on a heavily imbalanced dataset (1:578).
 
 **LightGBM + Optuna** · **PR-AUC 0.876**
@@ -68,6 +71,13 @@ Deliberate metric choice for imbalance, plus an interactive **Streamlit** demo.
 <td width="50%" valign="top">
 
 ### 📉 [Telco Churn Prediction](https://github.com/sm1ley68/telco-churn-prediction)
+
+<a href="https://github.com/sm1ley68/telco-churn-prediction">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/churn-signals.png" />
+    <img width="100%" src="assets/churn-signals.webp" alt="Illustration of two customer signals, one rising toward higher churn risk." />
+  </picture>
+</a>
 
 Predicting which telecom customers are about to leave.
 
