@@ -1,11 +1,18 @@
 <!-- ─────────────────────────────  BANNER  ───────────────────────────── -->
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/optical-header.jpg" />
-  <img width="100%" src="assets/optical-header.webp" alt="Yarik, Data Scientist and Machine Learning Engineer. Turning data into decisions. Building models that ship." />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/neural-header.jpg" />
+  <img width="100%" src="assets/neural-header.webp" alt="Yarik, Data Scientist and Machine Learning Engineer. Turning data into decisions. Building models that ship." />
 </picture>
 
-[Telegram](https://t.me/sm1ley68) · Moscow
+<div align="center">
+
+<p>
+  <a href="https://t.me/sm1ley68"><img src="https://img.shields.io/badge/Telegram-0d1117?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram"></a>
+  <img src="https://img.shields.io/badge/📍_Moscow-0d1117?style=flat-square&labelColor=0d1117" alt="Moscow">
+</p>
+
+</div>
 
 <!-- ─────────────────────────────  ABOUT  ───────────────────────────── -->
 
@@ -24,13 +31,6 @@ Always open to feedback and new connections — if you've got something to share
 ## 📌 Featured projects
 
 ### [Softline Store Advisor](https://github.com/sm1ley68/aiforge_support)
-
-<a href="https://github.com/sm1ley68/aiforge_support">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/advisor-flow.png" />
-    <img width="100%" src="assets/advisor-flow.webp" alt="Illustration of a customer question going through a product catalog to a grounded answer." />
-  </picture>
-</a>
 
 Team project. A B2B shopping assistant that helps buyers choose software, check product details, and get a quote in one chat.
 
