@@ -1,6 +1,9 @@
 <!-- ─────────────────────────────  BANNER  ───────────────────────────── -->
 
-<img width="100%" src="assets/github-profile-banner.jpg" alt="Yarik · Data Scientist · Machine Learning Engineer" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-profile-banner.jpg" />
+  <img width="100%" src="assets/github-profile-banner.webp" alt="Yarik · Data Scientist · Machine Learning Engineer" />
+</picture>
 
 <div align="center">
 
